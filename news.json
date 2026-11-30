@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T02:28+05:30",
+ "updated": "2026-11-30T14:36+05:30",
  "kernels": [
   {
    "moniker": "mainline",
-   "version": "7.4-rc4",
-   "date": "2026-11-22",
+   "version": "7.4-rc5",
+   "date": "2026-11-29",
    "eol": false,
-   "link": "https://git.kernel.org/torvalds/h/v7.4-rc4"
+   "link": "https://git.kernel.org/torvalds/h/v7.4-rc5"
   },
   {
    "moniker": "stable",
@@ -74,6 +74,12 @@
  ],
  "lwn": [
   {
+   "t": "Kernel prepatch 7.4-rc5",
+   "link": "https://lwn.net/Articles/1110302/",
+   "date": "2026-11-30T05:14+05:30",
+   "subscriber": false
+  },
+  {
    "t": "Dave Täht given the Jonathan B. Postel Service Award",
    "link": "https://lwn.net/Articles/1109691/",
    "date": "2026-11-25T23:46+05:30",
@@ -125,12 +131,6 @@
    "t": "Beyls: Wrapping up LLVM's relicensing effort",
    "link": "https://lwn.net/Articles/1108818/",
    "date": "2026-11-20T20:05+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Vim Classic 8.3.1 released",
-   "link": "https://lwn.net/Articles/1108817/",
-   "date": "2026-11-20T19:47+05:30",
    "subscriber": false
   }
  ]
