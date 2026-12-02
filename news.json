@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:45+05:30",
+ "updated": "2026-12-02T16:51+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -14,13 +14,6 @@
    "date": "2026-11-30",
    "eol": false,
    "link": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.7"
-  },
-  {
-   "moniker": "stable",
-   "version": "7.2.15",
-   "date": "2026-11-01",
-   "eol": true,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.2.15"
   },
   {
    "moniker": "longterm",
@@ -52,27 +45,39 @@
   },
   {
    "moniker": "longterm",
-   "version": "5.15.226",
-   "date": "2026-11-23",
-   "eol": false,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.226"
+   "version": "5.15.227",
+   "date": "2026-12-01",
+   "eol": true,
+   "link": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.227"
   },
   {
    "moniker": "longterm",
-   "version": "5.10.275",
-   "date": "2026-11-23",
-   "eol": false,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.275"
+   "version": "5.10.276",
+   "date": "2026-12-01",
+   "eol": true,
+   "link": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.276"
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261130",
-   "date": "2026-11-30",
+   "version": "next-20261201",
+   "date": "2026-12-01",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261130"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261201"
   }
  ],
  "lwn": [
+  {
+   "t": "Asymmetric cryptography is feeling the squeeze",
+   "link": "https://lwn.net/Articles/1110270/",
+   "date": "2026-12-01T19:33+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "Final 5.x stable kernels",
+   "link": "https://lwn.net/Articles/1110634/",
+   "date": "2026-12-01T18:55+05:30",
+   "subscriber": false
+  },
   {
    "t": "DNF4 and modularity slated to go away in Fedora 46",
    "link": "https://lwn.net/Articles/1108358/",
@@ -125,12 +130,6 @@
    "t": "Pop!_OS 26.04 LTS released",
    "link": "https://lwn.net/Articles/1109662/",
    "date": "2026-11-25T20:04+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Firefox 161.0 released",
-   "link": "https://lwn.net/Articles/1109478/",
-   "date": "2026-11-24T21:48+05:30",
    "subscriber": false
   }
  ]
