@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:59+05:30",
+ "updated": "2026-12-05T14:01+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -59,13 +59,19 @@
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261203",
-   "date": "2026-12-03",
+   "version": "next-20261204",
+   "date": "2026-12-04",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261203"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261204"
   }
  ],
  "lwn": [
+  {
+   "t": "A step toward scatterlist removal",
+   "link": "https://lwn.net/Articles/1111121/",
+   "date": "2026-12-04T20:21+05:30",
+   "subscriber": true
+  },
   {
    "t": "NixOS 26.11 released",
    "link": "https://lwn.net/Articles/1111447/",
@@ -124,12 +130,6 @@
    "t": "code.opensuse.org shutting down",
    "link": "https://lwn.net/Articles/1110585/",
    "date": "2026-11-30T20:23+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Three stable kernels for Monday",
-   "link": "https://lwn.net/Articles/1109665/",
-   "date": "2026-11-30T19:29+05:30",
    "subscriber": false
   }
  ]
