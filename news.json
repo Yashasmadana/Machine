@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:48+05:30",
+ "updated": "2026-12-07T02:28+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,12 @@
  ],
  "lwn": [
   {
+   "t": "Five more stable kernel updates",
+   "link": "https://lwn.net/Articles/1111654/",
+   "date": "2026-12-06T20:39+05:30",
+   "subscriber": false
+  },
+  {
    "t": "A step toward scatterlist removal",
    "link": "https://lwn.net/Articles/1111121/",
    "date": "2026-12-04T20:21+05:30",
@@ -124,12 +130,6 @@
    "t": "A new approach to Raspberry Pi OS releases",
    "link": "https://lwn.net/Articles/1110588/",
    "date": "2026-11-30T21:20+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "code.opensuse.org shutting down",
-   "link": "https://lwn.net/Articles/1110585/",
-   "date": "2026-11-30T20:23+05:30",
    "subscriber": false
   }
  ]
