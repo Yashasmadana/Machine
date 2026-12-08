@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:08+05:30",
+ "updated": "2026-12-09T05:18+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -59,13 +59,31 @@
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261207",
-   "date": "2026-12-07",
+   "version": "next-20261208",
+   "date": "2026-12-08",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261207"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261208"
   }
  ],
  "lwn": [
+  {
+   "t": "Firefox 162.0 released",
+   "link": "https://lwn.net/Articles/1112323/",
+   "date": "2026-12-09T00:43+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Debian APT may obsolete some repository configurations in 2027",
+   "link": "https://lwn.net/Articles/1108845/",
+   "date": "2026-12-08T20:30+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "Bluefin \"Dakotaraptor\" beta release",
+   "link": "https://lwn.net/Articles/1112290/",
+   "date": "2026-12-08T20:29+05:30",
+   "subscriber": false
+  },
   {
    "t": "A native API for Linux configuration: varlink + systemd",
    "link": "https://lwn.net/Articles/1107815/",
@@ -113,18 +131,6 @@
    "link": "https://lwn.net/Articles/1111126/",
    "date": "2026-12-02T23:27+05:30",
    "subscriber": false
-  },
-  {
-   "t": "Hardening system-call dispatch",
-   "link": "https://lwn.net/Articles/1110591/",
-   "date": "2026-12-02T21:15+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "Asymmetric cryptography is feeling the squeeze",
-   "link": "https://lwn.net/Articles/1110270/",
-   "date": "2026-12-01T19:33+05:30",
-   "subscriber": true
   }
  ]
 }
