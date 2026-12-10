@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:34+05:30",
+ "updated": "2026-12-10T09:15+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -59,13 +59,25 @@
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261208",
-   "date": "2026-12-08",
+   "version": "next-20261209",
+   "date": "2026-12-09",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261208"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261209"
   }
  ],
  "lwn": [
+  {
+   "t": "LWN.net Weekly Edition for December 10, 2026",
+   "link": "https://lwn.net/Articles/1111140/",
+   "date": "2026-12-10T05:40+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "More debate around the hierarchical bandwidth server",
+   "link": "https://lwn.net/Articles/1110599/",
+   "date": "2026-12-09T20:23+05:30",
+   "subscriber": true
+  },
   {
    "t": "Firefox 162.0 released",
    "link": "https://lwn.net/Articles/1112323/",
@@ -119,18 +131,6 @@
    "link": "https://lwn.net/Articles/1109473/",
    "date": "2026-12-03T19:36+05:30",
    "subscriber": true
-  },
-  {
-   "t": "LWN.net Weekly Edition for December 3, 2026",
-   "link": "https://lwn.net/Articles/1108400/",
-   "date": "2026-12-03T05:37+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "Mastodon 5.0 released",
-   "link": "https://lwn.net/Articles/1111126/",
-   "date": "2026-12-02T23:27+05:30",
-   "subscriber": false
   }
  ]
 }
