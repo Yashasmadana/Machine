@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:15+05:30",
+ "updated": "2026-12-11T11:43+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,12 @@
  ],
  "lwn": [
   {
+   "t": "Progress in the slow removal of high memory",
+   "link": "https://lwn.net/Articles/1111617/",
+   "date": "2026-12-10T20:47+05:30",
+   "subscriber": true
+  },
+  {
    "t": "LWN.net Weekly Edition for December 10, 2026",
    "link": "https://lwn.net/Articles/1111140/",
    "date": "2026-12-10T05:40+05:30",
@@ -118,18 +124,6 @@
    "t": "A step toward scatterlist removal",
    "link": "https://lwn.net/Articles/1111121/",
    "date": "2026-12-04T20:21+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "NixOS 26.11 released",
-   "link": "https://lwn.net/Articles/1111447/",
-   "date": "2026-12-04T05:20+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Publii: a headless CMS for static web sites",
-   "link": "https://lwn.net/Articles/1109473/",
-   "date": "2026-12-03T19:36+05:30",
    "subscriber": true
   }
  ]
