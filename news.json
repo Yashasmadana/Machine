@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:43+05:30",
+ "updated": "2026-12-12T11:41+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,30 @@
  ],
  "lwn": [
   {
+   "t": "Fedora Elections open until January 7",
+   "link": "https://lwn.net/Articles/1113190/",
+   "date": "2026-12-11T22:51+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Better response time on heterogeneous systems",
+   "link": "https://lwn.net/Articles/1112689/",
+   "date": "2026-12-11T20:34+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "A critical Home Assistant bug",
+   "link": "https://lwn.net/Articles/1113166/",
+   "date": "2026-12-11T20:15+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "OpenWrt changes its security policy",
+   "link": "https://lwn.net/Articles/1112900/",
+   "date": "2026-12-11T19:36+05:30",
+   "subscriber": false
+  },
+  {
    "t": "Progress in the slow removal of high memory",
    "link": "https://lwn.net/Articles/1111617/",
    "date": "2026-12-10T20:47+05:30",
@@ -106,24 +130,6 @@
    "t": "A native API for Linux configuration: varlink + systemd",
    "link": "https://lwn.net/Articles/1107815/",
    "date": "2026-12-07T23:06+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "Kernel prepatch 7.4-rc6",
-   "link": "https://lwn.net/Articles/1111669/",
-   "date": "2026-12-07T05:52+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Five more stable kernel updates",
-   "link": "https://lwn.net/Articles/1111654/",
-   "date": "2026-12-06T20:39+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "A step toward scatterlist removal",
-   "link": "https://lwn.net/Articles/1111121/",
-   "date": "2026-12-04T20:21+05:30",
    "subscriber": true
   }
  ]
