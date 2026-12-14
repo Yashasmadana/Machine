@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:26+05:30",
+ "updated": "2026-12-14T09:30+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,12 @@
  ],
  "lwn": [
   {
+   "t": "Kernel prepatch 7.4-rc7",
+   "link": "https://lwn.net/Articles/1113256/",
+   "date": "2026-12-14T05:12+05:30",
+   "subscriber": false
+  },
+  {
    "t": "Fedora Elections open until January 7",
    "link": "https://lwn.net/Articles/1113190/",
    "date": "2026-12-11T22:51+05:30",
@@ -125,12 +131,6 @@
    "link": "https://lwn.net/Articles/1112290/",
    "date": "2026-12-08T20:29+05:30",
    "subscriber": false
-  },
-  {
-   "t": "A native API for Linux configuration: varlink + systemd",
-   "link": "https://lwn.net/Articles/1107815/",
-   "date": "2026-12-07T23:06+05:30",
-   "subscriber": true
   }
  ]
 }
