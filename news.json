@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:52+05:30",
+ "updated": "2026-12-16T11:39+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -59,13 +59,31 @@
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261214",
-   "date": "2026-12-14",
+   "version": "next-20261215",
+   "date": "2026-12-15",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261214"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261215"
   }
  ],
  "lwn": [
+  {
+   "t": "Kdenlive 26.12 released",
+   "link": "https://lwn.net/Articles/1114207/",
+   "date": "2026-12-16T00:41+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Local privilege escalation via AccountsService and shadow-utils",
+   "link": "https://lwn.net/Articles/1114185/",
+   "date": "2026-12-15T20:26+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Cancellation support in BPF",
+   "link": "https://lwn.net/Articles/1112695/",
+   "date": "2026-12-15T20:20+05:30",
+   "subscriber": true
+  },
   {
    "t": "openSUSE governance referendum 2026",
    "link": "https://lwn.net/Articles/1112708/",
@@ -118,18 +136,6 @@
    "t": "Progress in the slow removal of high memory",
    "link": "https://lwn.net/Articles/1111617/",
    "date": "2026-12-10T20:47+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "LWN.net Weekly Edition for December 10, 2026",
-   "link": "https://lwn.net/Articles/1111140/",
-   "date": "2026-12-10T05:40+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "More debate around the hierarchical bandwidth server",
-   "link": "https://lwn.net/Articles/1110599/",
-   "date": "2026-12-09T20:23+05:30",
    "subscriber": true
   }
  ]
