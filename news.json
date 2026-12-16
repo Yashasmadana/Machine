@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:39+05:30",
+ "updated": "2026-12-17T02:55+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -59,13 +59,25 @@
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261215",
-   "date": "2026-12-15",
+   "version": "next-20261216",
+   "date": "2026-12-16",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261215"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261216"
   }
  ],
  "lwn": [
+  {
+   "t": "Late-bound argument defaults for Python",
+   "link": "https://lwn.net/Articles/1112333/",
+   "date": "2026-12-16T21:23+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "A Gentle Introduction to Xenomai (Sigma Star)",
+   "link": "https://lwn.net/Articles/1114418/",
+   "date": "2026-12-16T20:37+05:30",
+   "subscriber": false
+  },
   {
    "t": "Kdenlive 26.12 released",
    "link": "https://lwn.net/Articles/1114207/",
@@ -125,18 +137,6 @@
    "link": "https://lwn.net/Articles/1113166/",
    "date": "2026-12-11T20:15+05:30",
    "subscriber": false
-  },
-  {
-   "t": "OpenWrt changes its security policy",
-   "link": "https://lwn.net/Articles/1112900/",
-   "date": "2026-12-11T19:36+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Progress in the slow removal of high memory",
-   "link": "https://lwn.net/Articles/1111617/",
-   "date": "2026-12-10T20:47+05:30",
-   "subscriber": true
   }
  ]
 }
