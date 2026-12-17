@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:55+05:30",
+ "updated": "2026-12-17T12:12+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,12 @@
  ],
  "lwn": [
   {
+   "t": "LWN.net Weekly Edition for December 17, 2026",
+   "link": "https://lwn.net/Articles/1112856/",
+   "date": "2026-12-17T05:45+05:30",
+   "subscriber": true
+  },
+  {
    "t": "Late-bound argument defaults for Python",
    "link": "https://lwn.net/Articles/1112333/",
    "date": "2026-12-16T21:23+05:30",
@@ -131,12 +137,6 @@
    "link": "https://lwn.net/Articles/1112689/",
    "date": "2026-12-11T20:34+05:30",
    "subscriber": true
-  },
-  {
-   "t": "A critical Home Assistant bug",
-   "link": "https://lwn.net/Articles/1113166/",
-   "date": "2026-12-11T20:15+05:30",
-   "subscriber": false
   }
  ]
 }
