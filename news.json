@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:12+05:30",
+ "updated": "2026-12-17T23:35+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -59,13 +59,31 @@
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261216",
-   "date": "2026-12-16",
+   "version": "next-20261217",
+   "date": "2026-12-17",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261216"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261217"
   }
  ],
  "lwn": [
+  {
+   "t": "Systemd v263 released",
+   "link": "https://lwn.net/Articles/1114741/",
+   "date": "2026-12-17T21:23+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "The trouble with FUSE mounts in user namespaces",
+   "link": "https://lwn.net/Articles/1112005/",
+   "date": "2026-12-17T20:57+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "X.Org Xservers 26.1.0 released",
+   "link": "https://lwn.net/Articles/1114733/",
+   "date": "2026-12-17T20:27+05:30",
+   "subscriber": false
+  },
   {
    "t": "LWN.net Weekly Edition for December 17, 2026",
    "link": "https://lwn.net/Articles/1112856/",
@@ -119,24 +137,6 @@
    "link": "https://lwn.net/Articles/1113837/",
    "date": "2026-12-14T19:58+05:30",
    "subscriber": false
-  },
-  {
-   "t": "Kernel prepatch 7.4-rc7",
-   "link": "https://lwn.net/Articles/1113256/",
-   "date": "2026-12-14T05:12+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Fedora Elections open until January 7",
-   "link": "https://lwn.net/Articles/1113190/",
-   "date": "2026-12-11T22:51+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Better response time on heterogeneous systems",
-   "link": "https://lwn.net/Articles/1112689/",
-   "date": "2026-12-11T20:34+05:30",
-   "subscriber": true
   }
  ]
 }
