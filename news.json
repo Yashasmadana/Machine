@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:13+05:30",
+ "updated": "2026-12-20T23:01+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -17,10 +17,10 @@
   },
   {
    "moniker": "longterm",
-   "version": "6.18.69",
-   "date": "2026-12-19",
+   "version": "6.18.70",
+   "date": "2026-12-20",
    "eol": false,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.69"
+   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.70"
   },
   {
    "moniker": "longterm",
