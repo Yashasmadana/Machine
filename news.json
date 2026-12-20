@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:51+05:30",
+ "updated": "2026-12-20T11:13+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,12 @@
  ],
  "lwn": [
   {
+   "t": "Stable kernels for Saturday",
+   "link": "https://lwn.net/Articles/1115166/",
+   "date": "2026-12-20T01:30+05:30",
+   "subscriber": false
+  },
+  {
    "t": "Nocera: BlueZ news 2026",
    "link": "https://lwn.net/Articles/1115151/",
    "date": "2026-12-19T01:06+05:30",
@@ -131,12 +137,6 @@
    "link": "https://lwn.net/Articles/1114185/",
    "date": "2026-12-15T20:26+05:30",
    "subscriber": false
-  },
-  {
-   "t": "Cancellation support in BPF",
-   "link": "https://lwn.net/Articles/1112695/",
-   "date": "2026-12-15T20:20+05:30",
-   "subscriber": true
   }
  ]
 }
