@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:01+05:30",
+ "updated": "2026-12-21T11:58+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,18 @@
  ],
  "lwn": [
   {
+   "t": "The 7.4 kernel has been released",
+   "link": "https://lwn.net/Articles/1115143/",
+   "date": "2026-12-21T02:46+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Stable kernel for Sunday with one fix",
+   "link": "https://lwn.net/Articles/1115194/",
+   "date": "2026-12-20T23:10+05:30",
+   "subscriber": false
+  },
+  {
    "t": "Stable kernels for Saturday",
    "link": "https://lwn.net/Articles/1115166/",
    "date": "2026-12-20T01:30+05:30",
@@ -124,18 +136,6 @@
    "t": "A Gentle Introduction to Xenomai (Sigma Star)",
    "link": "https://lwn.net/Articles/1114418/",
    "date": "2026-12-16T20:37+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Kdenlive 26.12 released",
-   "link": "https://lwn.net/Articles/1114207/",
-   "date": "2026-12-16T00:41+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Local privilege escalation via AccountsService and shadow-utils",
-   "link": "https://lwn.net/Articles/1114185/",
-   "date": "2026-12-15T20:26+05:30",
    "subscriber": false
   }
  ]
