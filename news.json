@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T11:58+05:30",
+ "updated": "2026-12-22T02:49+05:30",
  "kernels": [
   {
    "moniker": "mainline",
-   "version": "7.4-rc7",
-   "date": "2026-12-13",
+   "version": "7.4",
+   "date": "2026-12-20",
    "eol": false,
-   "link": "https://git.kernel.org/torvalds/h/v7.4-rc7"
+   "link": "https://git.kernel.org/torvalds/h/v7.4"
   },
   {
    "moniker": "stable",
@@ -59,13 +59,37 @@
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261218",
-   "date": "2026-12-18",
+   "version": "next-20261221",
+   "date": "2026-12-21",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261218"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261221"
   }
  ],
  "lwn": [
+  {
+   "t": "OpenWrt 25.12.7 fixes critical vulnerability",
+   "link": "https://lwn.net/Articles/1115634/",
+   "date": "2026-12-22T01:18+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Git 2.98.0 released",
+   "link": "https://lwn.net/Articles/1115628/",
+   "date": "2026-12-21T23:37+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Some 7.4 kernel development statistics",
+   "link": "https://lwn.net/Articles/1114209/",
+   "date": "2026-12-21T20:49+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "Darktable 5.8.0 released",
+   "link": "https://lwn.net/Articles/1115620/",
+   "date": "2026-12-21T19:55+05:30",
+   "subscriber": false
+  },
   {
    "t": "The 7.4 kernel has been released",
    "link": "https://lwn.net/Articles/1115143/",
@@ -113,30 +137,6 @@
    "link": "https://lwn.net/Articles/1112005/",
    "date": "2026-12-17T20:57+05:30",
    "subscriber": true
-  },
-  {
-   "t": "X.Org Xservers 26.1.0 released",
-   "link": "https://lwn.net/Articles/1114733/",
-   "date": "2026-12-17T20:27+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "LWN.net Weekly Edition for December 17, 2026",
-   "link": "https://lwn.net/Articles/1112856/",
-   "date": "2026-12-17T05:45+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "Late-bound argument defaults for Python",
-   "link": "https://lwn.net/Articles/1112333/",
-   "date": "2026-12-16T21:23+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "A Gentle Introduction to Xenomai (Sigma Star)",
-   "link": "https://lwn.net/Articles/1114418/",
-   "date": "2026-12-16T20:37+05:30",
-   "subscriber": false
   }
  ]
 }
