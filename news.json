@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:36+05:30",
+ "updated": "2026-12-23T01:10+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,30 @@
  ],
  "lwn": [
   {
+   "t": "Zotero 11 released",
+   "link": "https://lwn.net/Articles/1115788/",
+   "date": "2026-12-22T21:44+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Finding human contributors in the age of LLMs",
+   "link": "https://lwn.net/Articles/1114205/",
+   "date": "2026-12-22T20:17+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "openSUSE governance referendum 2026 results",
+   "link": "https://lwn.net/Articles/1115784/",
+   "date": "2026-12-22T20:15+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Stenberg: curl 2026 unwrapped with graphs",
+   "link": "https://lwn.net/Articles/1115783/",
+   "date": "2026-12-22T19:50+05:30",
+   "subscriber": false
+  },
+  {
    "t": "OpenWrt 25.12.7 fixes critical vulnerability",
    "link": "https://lwn.net/Articles/1115634/",
    "date": "2026-12-22T01:18+05:30",
@@ -113,30 +137,6 @@
    "link": "https://lwn.net/Articles/1115151/",
    "date": "2026-12-19T01:06+05:30",
    "subscriber": false
-  },
-  {
-   "t": "Git prepares for its 3.0 release",
-   "link": "https://lwn.net/Articles/1113183/",
-   "date": "2026-12-18T20:23+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "Linux Mint 27 released",
-   "link": "https://lwn.net/Articles/1115134/",
-   "date": "2026-12-18T20:05+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Systemd v263 released",
-   "link": "https://lwn.net/Articles/1114741/",
-   "date": "2026-12-17T21:23+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "The trouble with FUSE mounts in user namespaces",
-   "link": "https://lwn.net/Articles/1112005/",
-   "date": "2026-12-17T20:57+05:30",
-   "subscriber": true
   }
  ]
 }
