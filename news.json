@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:08+05:30",
+ "updated": "2026-12-24T00:51+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -10,17 +10,17 @@
   },
   {
    "moniker": "stable",
-   "version": "7.3.10",
-   "date": "2026-12-19",
+   "version": "7.3.11",
+   "date": "2026-12-23",
    "eol": false,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10"
+   "link": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11"
   },
   {
    "moniker": "longterm",
-   "version": "6.18.70",
-   "date": "2026-12-20",
+   "version": "6.18.71",
+   "date": "2026-12-23",
    "eol": false,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.70"
+   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.71"
   },
   {
    "moniker": "longterm",
@@ -66,6 +66,30 @@
   }
  ],
  "lwn": [
+  {
+   "t": "LWN's 2026 retrospective",
+   "link": "https://lwn.net/Articles/1113188/",
+   "date": "2026-12-23T23:00+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "25 years of iterables and iterators in Python",
+   "link": "https://lwn.net/Articles/1115141/",
+   "date": "2026-12-23T20:08+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "Larson: How does your timezone affect CVE dwell times?",
+   "link": "https://lwn.net/Articles/1116171/",
+   "date": "2026-12-23T20:07+05:30",
+   "subscriber": false
+  },
+  {
+   "t": "Two stable kernels to spread holiday cheer",
+   "link": "https://lwn.net/Articles/1115828/",
+   "date": "2026-12-23T19:31+05:30",
+   "subscriber": false
+  },
   {
    "t": "Unpatched vulnerability affecting Forgejo instances",
    "link": "https://lwn.net/Articles/1115798/",
@@ -113,30 +137,6 @@
    "link": "https://lwn.net/Articles/1114209/",
    "date": "2026-12-21T20:49+05:30",
    "subscriber": true
-  },
-  {
-   "t": "Darktable 5.8.0 released",
-   "link": "https://lwn.net/Articles/1115620/",
-   "date": "2026-12-21T19:55+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "The 7.4 kernel has been released",
-   "link": "https://lwn.net/Articles/1115143/",
-   "date": "2026-12-21T02:46+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Stable kernel for Sunday with one fix",
-   "link": "https://lwn.net/Articles/1115194/",
-   "date": "2026-12-20T23:10+05:30",
-   "subscriber": false
-  },
-  {
-   "t": "Stable kernels for Saturday",
-   "link": "https://lwn.net/Articles/1115166/",
-   "date": "2026-12-20T01:30+05:30",
-   "subscriber": false
   }
  ]
 }
