@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:51+05:30",
+ "updated": "2026-12-24T12:19+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -67,6 +67,12 @@
  ],
  "lwn": [
   {
+   "t": "LWN.net Weekly Edition for December 24, 2026",
+   "link": "https://lwn.net/Articles/1114481/",
+   "date": "2026-12-24T07:34+05:30",
+   "subscriber": true
+  },
+  {
    "t": "LWN's 2026 retrospective",
    "link": "https://lwn.net/Articles/1113188/",
    "date": "2026-12-23T23:00+05:30",
@@ -131,12 +137,6 @@
    "link": "https://lwn.net/Articles/1115628/",
    "date": "2026-12-21T23:37+05:30",
    "subscriber": false
-  },
-  {
-   "t": "Some 7.4 kernel development statistics",
-   "link": "https://lwn.net/Articles/1114209/",
-   "date": "2026-12-21T20:49+05:30",
-   "subscriber": true
   }
  ]
 }
