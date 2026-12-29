@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:14+05:30",
+ "updated": "2026-12-30T02:00+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -59,13 +59,19 @@
   },
   {
    "moniker": "linux-next",
-   "version": "next-20261221",
-   "date": "2026-12-21",
+   "version": "next-20261229",
+   "date": "2026-12-29",
    "eol": false,
-   "link": "https://git.kernel.org/next/linux-next/h/next-20261221"
+   "link": "https://git.kernel.org/next/linux-next/h/next-20261229"
   }
  ],
  "lwn": [
+  {
+   "t": "In-place memory conversion for confidential VMs",
+   "link": "https://lwn.net/Articles/1113887/",
+   "date": "2026-12-29T19:50+05:30",
+   "subscriber": true
+  },
   {
    "t": "A pause for man-pages maintenance",
    "link": "https://lwn.net/Articles/1116771/",
@@ -125,18 +131,6 @@
    "link": "https://lwn.net/Articles/1113188/",
    "date": "2026-12-23T23:00+05:30",
    "subscriber": true
-  },
-  {
-   "t": "25 years of iterables and iterators in Python",
-   "link": "https://lwn.net/Articles/1115141/",
-   "date": "2026-12-23T20:08+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "Larson: How does your timezone affect CVE dwell times?",
-   "link": "https://lwn.net/Articles/1116171/",
-   "date": "2026-12-23T20:07+05:30",
-   "subscriber": false
   }
  ]
 }
