@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:54+05:30",
+ "updated": "2026-12-31T01:26+05:30",
  "kernels": [
   {
    "moniker": "mainline",
@@ -24,24 +24,24 @@
   },
   {
    "moniker": "longterm",
-   "version": "6.12.123",
-   "date": "2026-12-19",
+   "version": "6.12.124",
+   "date": "2026-12-30",
    "eol": false,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123"
+   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.124"
   },
   {
    "moniker": "longterm",
-   "version": "6.6.166",
-   "date": "2026-12-19",
+   "version": "6.6.167",
+   "date": "2026-12-30",
    "eol": false,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166"
+   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.167"
   },
   {
    "moniker": "longterm",
-   "version": "6.1.196",
-   "date": "2026-12-19",
+   "version": "6.1.197",
+   "date": "2026-12-30",
    "eol": false,
-   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.196"
+   "link": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.197"
   },
   {
    "moniker": "longterm",
@@ -66,6 +66,18 @@
   }
  ],
  "lwn": [
+  {
+   "t": "Paperless-ngx: a document-management system",
+   "link": "https://lwn.net/Articles/1107829/",
+   "date": "2026-12-30T20:25+05:30",
+   "subscriber": true
+  },
+  {
+   "t": "Three stable kernels for Wednesday",
+   "link": "https://lwn.net/Articles/1117028/",
+   "date": "2026-12-30T19:29+05:30",
+   "subscriber": false
+  },
   {
    "t": "In-place memory conversion for confidential VMs",
    "link": "https://lwn.net/Articles/1113887/",
@@ -119,18 +131,6 @@
    "link": "https://lwn.net/Articles/1116407/",
    "date": "2026-12-24T19:55+05:30",
    "subscriber": false
-  },
-  {
-   "t": "LWN.net Weekly Edition for December 24, 2026",
-   "link": "https://lwn.net/Articles/1114481/",
-   "date": "2026-12-24T07:34+05:30",
-   "subscriber": true
-  },
-  {
-   "t": "LWN's 2026 retrospective",
-   "link": "https://lwn.net/Articles/1113188/",
-   "date": "2026-12-23T23:00+05:30",
-   "subscriber": true
   }
  ]
 }
